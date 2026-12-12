@@ -145,5 +145,5 @@ Born as a venture project for the Wadhwani Foundation *Ignite* entrepreneurship 
 
 ---
 > Last updated: 12 Dec 2026
-> Status: Actively maintained.
+> Status: Open for improvements.
 > Focus: Clean code & clear docs.
