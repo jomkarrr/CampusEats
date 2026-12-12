@@ -142,3 +142,8 @@ Born as a venture project for the Wadhwani Foundation *Ignite* entrepreneurship 
 **Good food, zero waiting. 🍔**
 
 </div>
+
+---
+> Last updated: 12 Dec 2026
+> Status: Actively maintained.
+> Focus: Clean code & clear docs.
